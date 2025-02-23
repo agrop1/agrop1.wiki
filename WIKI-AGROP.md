@@ -1,4 +1,4 @@
-# 📌 Proyecto: Plataforma de Conexión para Artesanos y Campesinos
+# 📌 Proyecto: ECOFARM
 
 ## 1️⃣ Introducción
 
@@ -96,3 +96,8 @@ _(Se deben definir al menos 20 requisitos funcionales)_
 - **Almacenamiento de imágenes en ImageKit** para optimización y CDN.
 - **Autenticación solo mediante Clerk**.
 - **Diseño responsivo con Tailwind y DaisyUI**.
+
+ ---
+
+## 4️⃣ Términos y Condiciones 
+Por este enlace compartimos nuestros [Términos Y Condiciones](https://github.com/agrop1/agrop1/blob/eb689554e3e6a3f001c049f1a11319a30532385e/TE%CC%81RMINOS%20Y%20CONDICIONES%20DE%20USO.pdf)
