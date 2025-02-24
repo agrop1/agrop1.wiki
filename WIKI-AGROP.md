@@ -53,6 +53,7 @@ El sistema será una plataforma web desarrollada con **Next.js** y **TypeScript*
 | **Pasarela de pagos** | Integración con sistemas de pago en línea |
 
 ### 3.2 Funcionalidades Principales
+
 | Código | Requisito Funcional |
 |--------|--------------------|
 | FR01 | Registro y autenticación de usuarios mediante Clerk |
@@ -61,8 +62,20 @@ El sistema será una plataforma web desarrollada con **Next.js** y **TypeScript*
 | FR04 | Sistema de búsqueda y filtrado de productos |
 | FR05 | Interfaz para la compra de productos |
 | FR06 | Notificaciones de pedidos y mensajes entre usuarios |
-
-_(Se deben definir al menos 20 requisitos funcionales)_
+| FR07 | Integración con pasarelas de pago como Stripe o PayPal para procesar transacciones de manera segura. |
+| FR08 | Gestión de perfiles de usuario con información personal, preferencias y direcciones de envío. |
+| FR09 | Implementación de un carrito de compras con opciones para agregar, editar y eliminar productos. |
+| FR10 | Historial de compras y pedidos para compradores, con detalles del estado de cada transacción. |
+| FR11 | Gestión de inventario por parte de los vendedores, con alertas de stock bajo. |
+| FR12 | Sistema de reseñas y calificaciones para productos y vendedores. |
+| FR13 | Módulo de soporte y ayuda con un chat en vivo o sistema de tickets. |
+| FR14 | Generación de facturas electrónicas y comprobantes de pago automáticos. |
+| FR15 | Opciones de envío con integración de servicios logísticos y cálculo de tarifas en tiempo real. |
+| FR16 | Panel de control para vendedores con estadísticas de ventas y reportes de rendimiento. |
+| FR17 | Implementación de seguridad mediante autenticación multifactor (2FA) para usuarios y vendedores. |
+| FR18 | Funcionalidad de favoritos para que los compradores puedan guardar productos de interés. |
+| FR19 | Sistema de cupones y descuentos administrados por los vendedores. |
+| FR20 | Implementación de localización para mostrar productos cercanos o permitir la venta en ubicaciones específicas. |
 
 ### 3.3 Requisitos de Usabilidad
 | Código | Requisito de Usabilidad |
@@ -100,7 +113,7 @@ _(Se deben definir al menos 20 requisitos funcionales)_
  ---
 
 ## 4️⃣ Términos y Condiciones 
-Por este enlace compartimos nuestros [Términos Y Condiciones](https://github.com/agrop1/agrop1/blob/eb689554e3e6a3f001c049f1a11319a30532385e/TE%CC%81RMINOS%20Y%20CONDICIONES%20DE%20USO.pdf)
+Por este enlace compartimos nuestros [Términos Y Condiciones](https://github.com/agrop1/agrop1/blob/3586808e513862d8c60eb057a5c77f3490181422/TE%CC%81RMINOS%20Y%20CONDICIONES%20DE%20USO%20(1).pdf)
 
  ---
 
