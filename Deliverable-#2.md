@@ -1,4 +1,0 @@
-# Deliverable #2
-## 1 - Architecture & Data
-### 1.1 Deploy Diagram
-![](https://github.com/agrop1/agrop1/blob/9526b085b4ce86d3c1e7a390292f0867e4faba57/deploy.png)
