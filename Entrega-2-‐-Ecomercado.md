@@ -8,15 +8,15 @@
 ![](https://github.com/agrop1/agrop1/blob/ba00f5c281de0f09a55c81da9a66721b8c38f559/db_Ecomerc.png)
   ---
 ## 2️⃣ Mockups
-
+### Los Mockups por ahora no se presentarán en esta página
 
   ---
 ## 3️⃣ Repository
-
+[README - ECOMERCADO](https://github.com/agrop1/agrop1/blob/ba00f5c281de0f09a55c81da9a66721b8c38f559/README.md)
 
   ---
 ## 4️⃣ Video
-
+[WEEKLY #1](https://youtu.be/q0qU2_J_Gqs)
 
   ---
 ## 5️⃣ Project Management
