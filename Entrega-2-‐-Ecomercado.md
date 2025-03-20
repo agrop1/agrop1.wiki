@@ -8,7 +8,7 @@
 ![](https://github.com/agrop1/agrop1/blob/ba00f5c281de0f09a55c81da9a66721b8c38f559/db_Ecomerc.png)
   ---
 ## 2️⃣ Mockups
-### Los Mockups por ahora no se presentarán en esta página
+### [LINK MOCKUPS DEL PROYECTO](https://www.figma.com/design/URP8joyP28kQS6iR8VQihL/AgroApp?node-id=0-1&t=A60d3tXlF9rsoQCZ-1)
 
   ---
 ## 3️⃣ Repository
